@@ -40,7 +40,7 @@ Extensive experiments demonstrate that SPA delivers superior performance.
     * The CASIA dataset includes 7200 images from 200 palms.
         > Ying Hao, Zhenan Sun, Tieniu Tan, and Chao Ren, “Multispectral palm image fusion for accurate contact-free palmprint recognition,” IEEE Int. Conf. Image Process., pp. 281–284, 2008.
 
-- We extract the region of interest (ROI) according to the method described in the reference below. The cropped ROIs are then resized to a resolution of 3 × 224 × 224.
+- We extract the region of interest (ROI) according to the method described in the reference below. The cropped ROIs are then resized to a resolution of 3 × 128 × 128.
     > Huafeng Qin, Mounˆım A. El-Yacoubi, Jihai Lin, and Bo Liu, “Aniterative deep neural network for hand-vein verification,” IEEE Access, vol. 7, pp. 34823–34837, 2019.
 
 
