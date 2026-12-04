@@ -1,44 +1,6 @@
 from pytorch_lightning.loggers import TensorBoardLogger
 from pathlib import Path
-from SaMam.TRAIN.lightning_module import dataset
-# import io
-# import sys
-
-# class TensorBoardImageLogger(TensorBoardLogger):
-#     """
-#     Wrapper for TensorBoardLogger which logs images to disk,
-#         instead of the TensorBoard log file.
-#     """
-
-#     def __init__(self, *args, **kwargs):
-#         super().__init__(*args, **kwargs)
-#         exp = self.experiment
-
-#         # if not hasattr(exp, 'add_image'):
-#         exp.add_image = self.add_image
-
-#     def add_image(self, tag, img_tensor, global_step):
-#         dir = Path(self.log_dir, 'images')
-#         dir.mkdir(parents=True, exist_ok=True)
-
-#         file = dir.joinpath(f'{tag}_{global_step:09}.jpg')
-#         dataset.save(img_tensor, file)
-
-
-# class StdoutToTensorBoard(io.StringIO):
-#     """
-#     用于将 print 输出重定向到 TensorBoard 中。
-#     """
-#     def __init__(self, logger):
-#         super().__init__()
-#         self.logger = logger
-
-#     def write(self, text):
-#         super().write(text)
-#         if text.strip():  # 仅在文本非空时记录
-#             self.logger.experiment.add_text('stdout', text, self.logger._step)
-#         sys.stdout.flush()
-
+from Stm.TRAIN.lightning_module import dataset
 
 class TensorBoardImageLogger(TensorBoardLogger):
     """
